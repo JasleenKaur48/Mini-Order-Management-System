@@ -1,0 +1,45 @@
+h1 {
+  color: steelblue;
+  font-family: sans-serif;
+}
+form {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+label {
+  display: block; 
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+input[type="pen"],
+input[type="notebook"],
+input[type="stapler"],
+input[type="marker"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; 
+}
+
+button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+}

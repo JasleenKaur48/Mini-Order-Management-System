@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stationery Items</title>
+</head>
+<body>
+    <div class="Customer Details">
+    <h1>Customer Details</h1>
+        <label for="name">NAME:</label><br>
+        <input type="text" id="name" name="name" placeholder="Name of Customer" required><br><br>
+        <label for="name">DATE:</label><br>
+        <input type="date" id="date" name="date" placeholder="Order placed on?" required><br><br>
+        <label for="name">EMAIL ID:</label><br>
+        <input type="email" id="email" name="email" placeholder="Email Id" required>
+    </div>
+
+    <div class="Stationary">
+        <h1>Stationary Items</h1>
+        <h3>Cost of Pen:Rs.10/-</h3>
+        <h3>Cost of Notebook:Rs.50/-</h3>
+        <h3>Cost of Stapler:Rs.120/-</h3>
+        <h3>Cost of Marker:Rs.30/-</h3>
+        <form action="/submit_contact.php" method="post">
+            <p>
+                <label for="name">PENS:</label><br>
+                <select id="item" name="item">
+                <option value="">--Select no.of pens--</option>
+                <option value="">1</option>
+                <option value="">2</option>
+                <option value="">3</option>
+                <option value="">4</option>
+                <option value="">5</option>
+                <option value="">6</option>
+                <option value="">7</option>
+                <option value="">8</option>
+                <option value="">9</option>
+                <option value="">10</option>
+                <option value="">11</option>
+                <option value="">12</option>
+                <option value="">13</option>
+                <option value="">14</option>
+                <option value="">15</option>
+                <input type="text" id="name" name="pens" placeholder="*Any specific brand?*" required>
+            </p>
+            <p>
+                <label for="name">NOTEBOOKS:</label><br>
+                <select id="item" name="item">
+                <option value="">--Select no.of notebooks--</option>
+                <option value="">1</option>
+                <option value="">2</option>
+                <option value="">3</option>
+                <option value="">4</option>
+                <option value="">5</option>
+                <option value="">6</option>
+                <option value="">7</option>
+                <option value="">8</option>
+                <option value="">9</option>
+                <option value="">10</option>
+                <option value="">11</option>
+                <option value="">12</option>
+                <option value="">13</option>
+                <option value="">14</option>
+                <option value="">15</option>
+                <input type="text" id="name" name="notebooks" placeholder="*Any specific brand?*" required>
+            </p>
+            <p>
+                <label for="name">STAPLER:</label><br>
+                <select id="item" name="item">
+                <option value="">--Select no.of Staplers--</option>
+                <option value="">1</option>
+                <option value="">2</option>
+                <option value="">3</option>
+                <option value="">4</option>
+                <option value="">5</option>
+                <option value="">6</option>
+                <option value="">7</option>
+                <option value="">8</option>
+                <option value="">9</option>
+                <option value="">10</option>
+                <option value="">11</option>
+                <option value="">12</option>
+                <option value="">13</option>
+                <option value="">14</option>
+                <option value="">15</option>
+                <input type="text" id="name" name="staplers" placeholder="*Any specific brand?*" required>
+            </p>
+            <p>
+                <label for="name">MARKER:</label><br>
+                <select id="item" name="item">
+                <option value="">--Select no.of Markers--</option>
+                <option value="">1</option>
+                <option value="">2</option>
+                <option value="">3</option>
+                <option value="">4</option>
+                <option value="">5</option>
+                <option value="">6</option>
+                <option value="">7</option>
+                <option value="">8</option>
+                <option value="">9</option>
+                <option value="">10</option>
+                <option value="">11</option>
+                <option value="">12</option>
+                <option value="">13</option>
+                <option value="">14</option>
+                <option value="">15</option>
+                <input type="text" id="name" name="marker" placeholder="*Any specific brand?*" required>
+            </p>
+        </div>
+    <div class="Printing">
+        <h1>Printing Services</h1>
+        <h3>Cost of Black & White page:Rs.5/-</h3>
+        <h3>Cost of Coloured page:Rs.10/-</h3>
+        <h3>Urgent Delivery:Rs.50/-</h3>
+        <form action="/submit_contact.php" method="post">
+            <p>
+                <label for="name">No.of pages</label><br>
+                <select id="item" name="item">
+                <option value="">--Select no.of pages--</option>
+                <option value="">10</option>
+                <option value="">20</option>
+                <option value="">30</option>
+                <option value="">40</option>
+                <option value="">50</option>
+                <option value="">60</option>
+                <option value="">70</option>
+                <option value="">80</option>
+                <option value="">90</option>
+                <option value="">100</option>
+                <option value="">110</option>
+                <option value="">120</option>
+                <option value="">130</option>
+                <option value="">140</option>
+                <option value="">150</option>
+                <option value="">160</option>
+                <option value="">170</option>
+                <option value="">180</option>
+                <option value="">190</option>
+                <option value="">200</option>
+                <input type="text" id="name" name="pens" placeholder="*Pages more than 200?*" required>
+            </p>
+            <p>
+                <label for="name">Type of Pages</label><br>
+                <select id="item" name="item">
+                <option value="">--Select Type--</option>
+                <option value="">Black & White</option>
+                <option value="">Coloured</option>
+            <p>
+        </div>
+        <div class="invoice">
+            <h1>Combined Calculation & Tax</h1>
+            <h3>Fixed Delivery Charges:Rs.50/-</h3>
+            <h3>Discount:10%</h3>
+        </div>
+        <button type="submit">Submit</button>
+        </p>
+    </form>
+</body>
+</html>
